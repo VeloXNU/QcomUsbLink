@@ -1,0 +1,879 @@
+{
+  "soc_name": "pineapple",
+  "board_name": "nt01_sm8650",
+  "dwc3_base": 174063616,
+  "dwc3_size": 55612,
+  "apple_window_offset": 49152,
+  "qscratch_offset": 1017856,
+  "tcsr_base": 33316864,
+  "gcc_base": 1048576,
+  "smmu_base": 352321536,
+  "rsc_base": 396492800,
+  "cmd_db_base": 2177236992,
+  "cmd_db_size": 131072,
+  "spmi_core_base": 205520896,
+  "spmi_cnfg_base": 205705216,
+  "spmi_obs_base": 205783040,
+  "spmi_chn_base": 206569472,
+  "gic_intid": 165,
+  "smmu_sid": 64,
+  "dma_coherent": 1,
+  "hs_phy_type": 2,
+  "hs_phy_base": 143536128,
+  "eud_enable_base": 143532032,
+  "eud_detect_base": 203915264,
+  "repeater_spmi_sid": 7,
+  "repeater_spmi_periph": 253,
+  "eusb2_init": [
+    {
+      "offset": "0x94",
+      "mask": "0x2",
+      "value": "0x2"
+    },
+    {
+      "offset": "0x50",
+      "mask": "0x2",
+      "value": "0x2"
+    },
+    {
+      "offset": "0x54",
+      "mask": "0x9",
+      "value": "0x9"
+    },
+    {
+      "offset": "0x130",
+      "mask": "0x4",
+      "value": "0x4"
+    },
+    {
+      "offset": "0x98",
+      "mask": "0x40",
+      "value": "0x0"
+    },
+    {
+      "offset": "0xb8",
+      "mask": "0x1",
+      "value": "0x1"
+    },
+    {
+      "offset": "0x54",
+      "mask": "0x70",
+      "value": "0x40"
+    },
+    {
+      "offset": "0x5c",
+      "mask": "0xff",
+      "value": "0xc8"
+    },
+    {
+      "offset": "0x60",
+      "mask": "0xf",
+      "value": "0x0"
+    },
+    {
+      "offset": "0x60",
+      "mask": "0xf0",
+      "value": "0x0"
+    },
+    {
+      "offset": "0x58",
+      "mask": "0xfe",
+      "value": "0x0"
+    },
+    {
+      "offset": "0x68",
+      "mask": "0xfc",
+      "value": "0x20"
+    },
+    {
+      "offset": "0x68",
+      "mask": "0x3",
+      "value": "0x1"
+    },
+    {
+      "offset": "0x6c",
+      "mask": "0x1f",
+      "value": "0x10"
+    },
+    {
+      "offset": "0x70",
+      "mask": "0x7",
+      "value": "0x0"
+    },
+    {
+      "offset": "0x6c",
+      "mask": "0xc0",
+      "value": "0x40"
+    },
+    {
+      "offset": "0x64",
+      "mask": "0x10",
+      "value": "0x10"
+    },
+    {
+      "offset": "0x7c",
+      "mask": "0x7",
+      "value": "0x0"
+    },
+    {
+      "offset": "0x7c",
+      "mask": "0x60",
+      "value": "0x40"
+    },
+    {
+      "offset": "0x7c",
+      "mask": "0x18",
+      "value": "0x8"
+    },
+    {
+      "offset": "0x78",
+      "mask": "0x38",
+      "value": "0x18"
+    },
+    {
+      "offset": "0x78",
+      "mask": "0xc0",
+      "value": "0x0"
+    },
+    {
+      "offset": "0x64",
+      "mask": "0xc",
+      "value": "0xc"
+    },
+    {
+      "offset": "0x3c",
+      "mask": "0x1",
+      "value": "0x1"
+    },
+    {
+      "offset": "0x54",
+      "mask": "0x2",
+      "value": "0x2"
+    },
+    {
+      "offset": "0x54",
+      "mask": "0x4",
+      "value": "0x0"
+    },
+    {
+      "offset": "0x50",
+      "mask": "0x2",
+      "value": "0x0"
+    },
+    {
+      "offset": "0x64",
+      "mask": "0x8",
+      "value": "0x0"
+    },
+    {
+      "offset": "0x94",
+      "mask": "0x2",
+      "value": "0x0"
+    }
+  ],
+  "ss_phy_type": 1,
+  "ss_phy_base": 143556608,
+  "qmp_reg_offsets": [
+    7188,
+    7944,
+    7956,
+    7232,
+    7168,
+    7236,
+    65535,
+    8,
+    4,
+    28,
+    0,
+    16,
+    7680
+  ],
+  "qmp_init": [
+    {
+      "offset": "0x1000",
+      "value": "0xc0"
+    },
+    {
+      "offset": "0x1004",
+      "value": "0x1"
+    },
+    {
+      "offset": "0x1010",
+      "value": "0x2"
+    },
+    {
+      "offset": "0x1014",
+      "value": "0x16"
+    },
+    {
+      "offset": "0x1018",
+      "value": "0x36"
+    },
+    {
+      "offset": "0x101c",
+      "value": "0x4"
+    },
+    {
+      "offset": "0x1020",
+      "value": "0x16"
+    },
+    {
+      "offset": "0x1024",
+      "value": "0x41"
+    },
+    {
+      "offset": "0x1028",
+      "value": "0x41"
+    },
+    {
+      "offset": "0x102c",
+      "value": "0x0"
+    },
+    {
+      "offset": "0x1030",
+      "value": "0x55"
+    },
+    {
+      "offset": "0x1034",
+      "value": "0x75"
+    },
+    {
+      "offset": "0x1038",
+      "value": "0x1"
+    },
+    {
+      "offset": "0x103c",
+      "value": "0x1"
+    },
+    {
+      "offset": "0x1048",
+      "value": "0x25"
+    },
+    {
+      "offset": "0x104c",
+      "value": "0x2"
+    },
+    {
+      "offset": "0x1050",
+      "value": "0x5c"
+    },
+    {
+      "offset": "0x1054",
+      "value": "0xf"
+    },
+    {
+      "offset": "0x1058",
+      "value": "0x5c"
+    },
+    {
+      "offset": "0x105c",
+      "value": "0xf"
+    },
+    {
+      "offset": "0x1060",
+      "value": "0xc0"
+    },
+    {
+      "offset": "0x1064",
+      "value": "0x1"
+    },
+    {
+      "offset": "0x1070",
+      "value": "0x2"
+    },
+    {
+      "offset": "0x1074",
+      "value": "0x16"
+    },
+    {
+      "offset": "0x1078",
+      "value": "0x36"
+    },
+    {
+      "offset": "0x1080",
+      "value": "0x8"
+    },
+    {
+      "offset": "0x1084",
+      "value": "0x1a"
+    },
+    {
+      "offset": "0x1088",
+      "value": "0x41"
+    },
+    {
+      "offset": "0x108c",
+      "value": "0x0"
+    },
+    {
+      "offset": "0x1090",
+      "value": "0x55"
+    },
+    {
+      "offset": "0x1094",
+      "value": "0x75"
+    },
+    {
+      "offset": "0x1098",
+      "value": "0x1"
+    },
+    {
+      "offset": "0x10a8",
+      "value": "0x25"
+    },
+    {
+      "offset": "0x10ac",
+      "value": "0x2"
+    },
+    {
+      "offset": "0x10bc",
+      "value": "0xa"
+    },
+    {
+      "offset": "0x10c0",
+      "value": "0x1"
+    },
+    {
+      "offset": "0x10cc",
+      "value": "0x62"
+    },
+    {
+      "offset": "0x10d0",
+      "value": "0x2"
+    },
+    {
+      "offset": "0x10e8",
+      "value": "0xc"
+    },
+    {
+      "offset": "0x1110",
+      "value": "0x1a"
+    },
+    {
+      "offset": "0x1124",
+      "value": "0x14"
+    },
+    {
+      "offset": "0x1140",
+      "value": "0x4"
+    },
+    {
+      "offset": "0x1170",
+      "value": "0x20"
+    },
+    {
+      "offset": "0x1174",
+      "value": "0x16"
+    },
+    {
+      "offset": "0x11a4",
+      "value": "0xb6"
+    },
+    {
+      "offset": "0x11a8",
+      "value": "0x4b"
+    },
+    {
+      "offset": "0x11ac",
+      "value": "0x37"
+    },
+    {
+      "offset": "0x11b4",
+      "value": "0xc"
+    },
+    {
+      "offset": "0x1234",
+      "value": "0x0"
+    },
+    {
+      "offset": "0x1238",
+      "value": "0x0"
+    },
+    {
+      "offset": "0x123c",
+      "value": "0x1f"
+    },
+    {
+      "offset": "0x1240",
+      "value": "0x9"
+    },
+    {
+      "offset": "0x1284",
+      "value": "0xf5"
+    },
+    {
+      "offset": "0x128c",
+      "value": "0x3f"
+    },
+    {
+      "offset": "0x1290",
+      "value": "0x3f"
+    },
+    {
+      "offset": "0x1294",
+      "value": "0x5f"
+    },
+    {
+      "offset": "0x12a4",
+      "value": "0x12"
+    },
+    {
+      "offset": "0x12e4",
+      "value": "0x21"
+    },
+    {
+      "offset": "0x1408",
+      "value": "0xa"
+    },
+    {
+      "offset": "0x1414",
+      "value": "0x6"
+    },
+    {
+      "offset": "0x1430",
+      "value": "0x2f"
+    },
+    {
+      "offset": "0x1434",
+      "value": "0x7f"
+    },
+    {
+      "offset": "0x143c",
+      "value": "0xff"
+    },
+    {
+      "offset": "0x1440",
+      "value": "0xf"
+    },
+    {
+      "offset": "0x1444",
+      "value": "0x99"
+    },
+    {
+      "offset": "0x144c",
+      "value": "0x8"
+    },
+    {
+      "offset": "0x1450",
+      "value": "0x8"
+    },
+    {
+      "offset": "0x1454",
+      "value": "0x0"
+    },
+    {
+      "offset": "0x1458",
+      "value": "0xa"
+    },
+    {
+      "offset": "0x1460",
+      "value": "0xa0"
+    },
+    {
+      "offset": "0x14d4",
+      "value": "0x54"
+    },
+    {
+      "offset": "0x14d8",
+      "value": "0xf"
+    },
+    {
+      "offset": "0x14dc",
+      "value": "0x13"
+    },
+    {
+      "offset": "0x14ec",
+      "value": "0xf"
+    },
+    {
+      "offset": "0x14f0",
+      "value": "0x4a"
+    },
+    {
+      "offset": "0x14f4",
+      "value": "0xa"
+    },
+    {
+      "offset": "0x14f8",
+      "value": "0x7"
+    },
+    {
+      "offset": "0x14fc",
+      "value": "0x0"
+    },
+    {
+      "offset": "0x1510",
+      "value": "0x47"
+    },
+    {
+      "offset": "0x151c",
+      "value": "0x4"
+    },
+    {
+      "offset": "0x1524",
+      "value": "0xe"
+    },
+    {
+      "offset": "0x155c",
+      "value": "0x3f"
+    },
+    {
+      "offset": "0x1560",
+      "value": "0xbf"
+    },
+    {
+      "offset": "0x1564",
+      "value": "0xff"
+    },
+    {
+      "offset": "0x1568",
+      "value": "0xdf"
+    },
+    {
+      "offset": "0x156c",
+      "value": "0xed"
+    },
+    {
+      "offset": "0x1570",
+      "value": "0xdc"
+    },
+    {
+      "offset": "0x1574",
+      "value": "0x5c"
+    },
+    {
+      "offset": "0x1578",
+      "value": "0x9f"
+    },
+    {
+      "offset": "0x157c",
+      "value": "0x1d"
+    },
+    {
+      "offset": "0x1580",
+      "value": "0x3d"
+    },
+    {
+      "offset": "0x15a0",
+      "value": "0x4"
+    },
+    {
+      "offset": "0x15a4",
+      "value": "0x38"
+    },
+    {
+      "offset": "0x15a8",
+      "value": "0xc"
+    },
+    {
+      "offset": "0x15b0",
+      "value": "0x10"
+    },
+    {
+      "offset": "0x15e4",
+      "value": "0x14"
+    },
+    {
+      "offset": "0x15f8",
+      "value": "0x8"
+    },
+    {
+      "offset": "0x1634",
+      "value": "0x0"
+    },
+    {
+      "offset": "0x1638",
+      "value": "0x0"
+    },
+    {
+      "offset": "0x163c",
+      "value": "0x1f"
+    },
+    {
+      "offset": "0x1640",
+      "value": "0x9"
+    },
+    {
+      "offset": "0x1684",
+      "value": "0xf5"
+    },
+    {
+      "offset": "0x168c",
+      "value": "0x3f"
+    },
+    {
+      "offset": "0x1690",
+      "value": "0x3f"
+    },
+    {
+      "offset": "0x1694",
+      "value": "0x5f"
+    },
+    {
+      "offset": "0x16a4",
+      "value": "0x12"
+    },
+    {
+      "offset": "0x16e4",
+      "value": "0x5"
+    },
+    {
+      "offset": "0x1808",
+      "value": "0xa"
+    },
+    {
+      "offset": "0x1814",
+      "value": "0x6"
+    },
+    {
+      "offset": "0x1830",
+      "value": "0x2f"
+    },
+    {
+      "offset": "0x1834",
+      "value": "0x7f"
+    },
+    {
+      "offset": "0x183c",
+      "value": "0xff"
+    },
+    {
+      "offset": "0x1840",
+      "value": "0xf"
+    },
+    {
+      "offset": "0x1844",
+      "value": "0x99"
+    },
+    {
+      "offset": "0x184c",
+      "value": "0x8"
+    },
+    {
+      "offset": "0x1850",
+      "value": "0x8"
+    },
+    {
+      "offset": "0x1854",
+      "value": "0x0"
+    },
+    {
+      "offset": "0x1858",
+      "value": "0xa"
+    },
+    {
+      "offset": "0x1860",
+      "value": "0xa0"
+    },
+    {
+      "offset": "0x18d4",
+      "value": "0x54"
+    },
+    {
+      "offset": "0x18d8",
+      "value": "0xf"
+    },
+    {
+      "offset": "0x18dc",
+      "value": "0x13"
+    },
+    {
+      "offset": "0x18ec",
+      "value": "0xf"
+    },
+    {
+      "offset": "0x18f0",
+      "value": "0x4a"
+    },
+    {
+      "offset": "0x18f4",
+      "value": "0xa"
+    },
+    {
+      "offset": "0x18f8",
+      "value": "0x7"
+    },
+    {
+      "offset": "0x18fc",
+      "value": "0x0"
+    },
+    {
+      "offset": "0x1910",
+      "value": "0x47"
+    },
+    {
+      "offset": "0x191c",
+      "value": "0x4"
+    },
+    {
+      "offset": "0x1924",
+      "value": "0xe"
+    },
+    {
+      "offset": "0x195c",
+      "value": "0xbf"
+    },
+    {
+      "offset": "0x1960",
+      "value": "0xbf"
+    },
+    {
+      "offset": "0x1964",
+      "value": "0xbf"
+    },
+    {
+      "offset": "0x1968",
+      "value": "0xdf"
+    },
+    {
+      "offset": "0x196c",
+      "value": "0xfd"
+    },
+    {
+      "offset": "0x1970",
+      "value": "0xdc"
+    },
+    {
+      "offset": "0x1974",
+      "value": "0x5c"
+    },
+    {
+      "offset": "0x1978",
+      "value": "0x9f"
+    },
+    {
+      "offset": "0x197c",
+      "value": "0x1d"
+    },
+    {
+      "offset": "0x1980",
+      "value": "0x3d"
+    },
+    {
+      "offset": "0x19a0",
+      "value": "0x4"
+    },
+    {
+      "offset": "0x19a4",
+      "value": "0x38"
+    },
+    {
+      "offset": "0x19a8",
+      "value": "0xc"
+    },
+    {
+      "offset": "0x19b0",
+      "value": "0x10"
+    },
+    {
+      "offset": "0x19e4",
+      "value": "0x14"
+    },
+    {
+      "offset": "0x19f8",
+      "value": "0x8"
+    },
+    {
+      "offset": "0x1cc4",
+      "value": "0xc4"
+    },
+    {
+      "offset": "0x1cc8",
+      "value": "0x89"
+    },
+    {
+      "offset": "0x1ccc",
+      "value": "0x20"
+    },
+    {
+      "offset": "0x1cd8",
+      "value": "0x13"
+    },
+    {
+      "offset": "0x1cdc",
+      "value": "0x21"
+    },
+    {
+      "offset": "0x1d88",
+      "value": "0x99"
+    },
+    {
+      "offset": "0x1d90",
+      "value": "0xe7"
+    },
+    {
+      "offset": "0x1d94",
+      "value": "0x3"
+    },
+    {
+      "offset": "0x1db0",
+      "value": "0xa"
+    },
+    {
+      "offset": "0x1dc0",
+      "value": "0x88"
+    },
+    {
+      "offset": "0x1dc4",
+      "value": "0x13"
+    },
+    {
+      "offset": "0x1dd0",
+      "value": "0xc"
+    },
+    {
+      "offset": "0x1ddc",
+      "value": "0x4b"
+    },
+    {
+      "offset": "0x1dec",
+      "value": "0x10"
+    },
+    {
+      "offset": "0x1f00",
+      "value": "0x68"
+    },
+    {
+      "offset": "0x1f18",
+      "value": "0xf8"
+    },
+    {
+      "offset": "0x1f3c",
+      "value": "0x7"
+    },
+    {
+      "offset": "0x1f40",
+      "value": "0x40"
+    },
+    {
+      "offset": "0x1f44",
+      "value": "0x0"
+    }
+  ],
+  "gcc_usb_bcr": 233472,
+  "gcc_phy_bcr": 73728,
+  "gcc_gdsc_usb": 233476,
+  "gcc_gdsc_phy": 327704,
+  "rails": [
+    {
+      "name": "ldoe1",
+      "mv": 880
+    },
+    {
+      "name": "ldoe3",
+      "mv": 1200
+    },
+    {
+      "name": "ldob15",
+      "mv": 1800
+    },
+    {
+      "name": "ldob5",
+      "mv": 3104
+    },
+    {
+      "name": "ldof3",
+      "mv": 912
+    }
+  ]
+}

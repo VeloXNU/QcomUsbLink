@@ -1,0 +1,10 @@
+build/
+*.o
+*.a
+*.so
+*.dylib
+*.out
+__pycache__/
+*.pyc
+.DS_Store
+out/
