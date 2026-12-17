@@ -65,6 +65,12 @@ size_t qul_runtime_tick(struct qul_runtime *rt);
 /* Trigger clean handoff from early CDC-ACM mux to iOS AppleUSBXDCI/XHCI. */
 int qul_runtime_handoff_to_ios(struct qul_runtime *rt, uint32_t reason);
 
+/* Revert from iOS mode back to early debug mode (e.g. on 10s enum timeout or user switch). */
+int qul_runtime_revert_to_debug(struct qul_runtime *rt, uint32_t reason);
+
+/* Unified dual-mode switch entrypoint (ios_mode: 0=debug, 1=ios) for VeloHub callback. */
+int qul_runtime_set_mode(struct qul_runtime *rt, int ios_mode, uint32_t reason);
+
 /* Emergency panic drain (called from XNU panic path). */
 void qul_runtime_panic_flush(struct qul_runtime *rt);
 

@@ -192,10 +192,44 @@ int qul_runtime_handoff_to_ios(struct qul_runtime *rt, uint32_t reason)
     (void)qul_dwc3_stop_for_handoff(&rt->dwc3);
 
     /* 3. Hand controller over to iOS AppleUSBXDCI / AppleUSBXHCI */
+    rt->mode = QUL_MODE_IOS;
     rt->state = QUL_STATE_IOS_ACTIVE;
     if (rt->cbs.on_ios_attach)
         return rt->cbs.on_ios_attach(rt->cbs.cookie, &rt->hal);
     return 1;
+}
+
+int qul_runtime_revert_to_debug(struct qul_runtime *rt, uint32_t reason)
+{
+    if (!rt) return 0;
+    if (rt->state == QUL_STATE_EARLY_ACTIVE) return 1;
+    if (rt->state != QUL_STATE_IOS_ACTIVE && rt->state != QUL_STATE_HANDOFF_DRAINING)
+        return 0;
+
+    /* Re-arm early debug mux state & notify host of debug mode return */
+    rt->mode = QUL_MODE_DEBUG;
+    rt->state = QUL_STATE_EARLY_ACTIVE;
+    rt->handoff_requested = 0u;
+
+    uint8_t notice[16];
+    qul_put_le32(notice + 0, QUL_MODE_DEBUG);
+    qul_put_le32(notice + 4, reason);
+    qul_put_le32(notice + 8, 0u);
+    qul_put_le32(notice + 12, 0u);
+    (void)qul_mux_enqueue_ctrl(&rt->sched, QUL_CH_HANDOFF, QUL_FLAG_URGENT,
+                               notice, sizeof(notice));
+    return 1;
+}
+
+int qul_runtime_set_mode(struct qul_runtime *rt, int ios_mode, uint32_t reason)
+{
+    if (!rt) return -1;
+    if (ios_mode) {
+        if (rt->state == QUL_STATE_IOS_ACTIVE) return 0;
+        return qul_runtime_handoff_to_ios(rt, reason) ? 0 : -1;
+    }
+    if (rt->state == QUL_STATE_EARLY_ACTIVE) return 0;
+    return qul_runtime_revert_to_debug(rt, reason) ? 0 : -1;
 }
 
 void qul_runtime_panic_flush(struct qul_runtime *rt)
